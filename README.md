@@ -1,7 +1,7 @@
 # About Me
 - 👋 Hi, I’m Miguel
-- 👀 I’m interested in Language Learning (English, Japanese, Spanish, Java, Python, .NET C#)
-- 📫 How to reach me 13104391508@163.com
+- 👀 I’m interested in Music, Language Learning (English, Japanese, Spanish, Java, Python, .NET C#) and AI.
+- 📫 How to reach me dumingrui@xdintech.cn
 
 
 <!---
